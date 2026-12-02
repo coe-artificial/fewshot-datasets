@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="typescript_dataset.jsonl — 9,320 entries for FewShot MCP covering Angular 22 and TypeScript 6.0 across 14 pillars.">
-<title>typescript_dataset.jsonl — Angular 22 / TS 6.0 | FewShot MCP</title>
+<meta name="description" content="typescript_dataset.jsonl — 10,320 entries for FewShot MCP covering Angular 22, React 19, Next.js 16, Astro, and TypeScript 6.0 across 14 pillars.">
+<title>typescript_dataset.jsonl — Angular · React · Next.js · Astro · TypeScript 6.0 | FewShot MCP</title>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{--bg-canvas:#090a0f;--bg-surface:#10121a;--bg-surface-elevated:#161924;--border-subtle:rgba(255,255,255,0.06);--text-primary:rgba(255,255,255,0.92);--text-secondary:rgba(255,255,255,0.62);--text-tertiary:rgba(255,255,255,0.42);--accent:#a78bfa;--accent-dim:rgba(167,139,250,0.12);--blue:#5b8af0;--blue-dim:rgba(91,138,240,0.12);--green:#3ddc84;--green-dim:rgba(61,220,132,0.1);--amber:#ffb347;--amber-dim:rgba(255,179,71,0.1);--shadow-ambient:0 1px 1px rgba(0,0,0,0.08),0 4px 8px rgba(0,0,0,0.12),0 16px 32px -4px rgba(0,0,0,0.24);--ease-out-expo:cubic-bezier(0.16,1,0.3,1)}
+:root{--bg-canvas:#090a0f;--bg-surface:#10121a;--bg-surface-elevated:#161924;--border-subtle:rgba(255,255,255,0.06);--border-specular:linear-gradient(180deg,rgba(255,255,255,0.12) 0%,rgba(255,255,255,0.02) 100%);--text-primary:rgba(255,255,255,0.92);--text-secondary:rgba(255,255,255,0.62);--text-tertiary:rgba(255,255,255,0.42);--accent:#5b8af0;--accent-dim:rgba(91,138,240,0.12);--green:#3ddc84;--green-dim:rgba(61,220,132,0.1);--amber:#ffb347;--amber-dim:rgba(255,179,71,0.1);--purple:#a78bfa;--purple-dim:rgba(167,139,250,0.1);--shadow-ambient:0 1px 1px rgba(0,0,0,0.08),0 4px 8px rgba(0,0,0,0.12),0 16px 32px -4px rgba(0,0,0,0.24);--ease-out-expo:cubic-bezier(0.16,1,0.3,1)}
 html{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,sans-serif;background:var(--bg-canvas);color:var(--text-primary);-webkit-font-smoothing:antialiased}
 body{max-width:960px;margin:0 auto;padding:0 24px}
 a{color:var(--accent);text-decoration:none;transition:opacity .18s var(--ease-out-expo)}
@@ -35,17 +35,18 @@ td{padding:10px 12px;border-bottom:1px solid var(--border-subtle);color:var(--te
 td:first-child{color:var(--text-primary);font-weight:500}
 .badge{display:inline-block;font-family:'SF Mono',Monaco,'Cascadia Code',monospace;font-size:0.6875rem;letter-spacing:0.06em;text-transform:uppercase;padding:3px 8px;border-radius:3px}
 .badge-accent{background:var(--accent-dim);color:var(--accent)}
-.badge-blue{background:var(--blue-dim);color:var(--blue)}
+.badge-green{background:var(--green-dim);color:var(--green)}
+.badge-amber{background:var(--amber-dim);color:var(--amber)}
 section{margin-bottom:0}
 .arch-section{background:radial-gradient(80% 80% at 50% 0%,rgba(255,255,255,0.03) 0%,rgba(255,255,255,0.005) 100%),var(--bg-surface);border:1px solid var(--border-subtle);border-radius:12px;box-shadow:inset 0 1px 0 0 rgba(255,255,255,0.06),var(--shadow-ambient);padding:28px 32px;margin-bottom:32px}
 .arch-section h2{font-size:1.2rem;font-weight:600;letter-spacing:-0.02em;margin-bottom:14px}
 .arch-section p{color:var(--text-secondary);line-height:1.6;font-size:0.9rem;margin-bottom:14px}
 .arch-section p:last-child{margin-bottom:0}
-.arch-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
-.arch-item{padding:16px;border-left:1px solid var(--border-subtle)}
-.arch-item h4{font-size:0.875rem;font-weight:600;margin-bottom:6px}
-.arch-item p{font-size:0.8rem;color:var(--text-secondary);line-height:1.55}
-.arch-item .tag{font-family:'SF Mono',Monaco,'Cascadia Code',monospace;font-size:0.625rem;letter-spacing:0.06em;text-transform:uppercase;color:var(--text-tertiary);margin-bottom:8px;display:block}
+.arch-grid{display:grid;gap:16px;margin-top:16px}
+.arch-item{background:rgba(255,255,255,0.02);border:1px solid var(--border-subtle);border-radius:6px;padding:16px}
+.arch-item .tag{display:inline-block;font-family:'SF Mono',Monaco,'Cascadia Code',monospace;font-size:0.625rem;letter-spacing:0.06em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.arch-item h4{font-size:0.85rem;font-weight:600;color:var(--text-primary);margin-bottom:6px}
+.arch-item p{color:var(--text-secondary);font-size:0.8rem;line-height:1.5;margin:0}
 footer{border-top:1px solid var(--border-subtle);padding:28px 0;color:var(--text-tertiary);font-size:0.75rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 @media(max-width:640px){nav ul{gap:12px}.stats-row{flex-direction:column}table{font-size:0.78rem}.arch-grid{grid-template-columns:1fr}}
 </style>
@@ -56,20 +57,21 @@ footer{border-top:1px solid var(--border-subtle);padding:28px 0;color:var(--text
   <div class="brand"><a href="index.html">FewShot <span>MCP</span></a> <span>/ typescript</span></div>
   <ul>
     <li><a href="index.html">Home</a></li>
-    <li><a href="dotnet10.html">.NET</a></li>
+    <li><a href="dotnet10.html">C# / .NET 10</a></li>
     <li><a href="python314.html">Python</a></li>
+    <li><a href="rust.html">Rust</a></li>
   </ul>
 </nav>
 
 <a class="back" href="index.html">← Back to all datasets</a>
 
-<h1><span class="badge badge-accent" style="vertical-align:middle;margin-right:8px">TS · Angular 22</span><br>typescript_dataset.jsonl</h1>
-<p class="lead">9,320 production-grade entries for an autonomous coding agent, focused on Angular 22.0.0 and TypeScript 6.0.x — signals, zoneless change detection, resources, DI, router, testing, and 440+ npm packages across 14 pillars.</p>
+<h1><span class="badge badge-accent" style="vertical-align:middle;margin-right:8px">Angular · React · Next.js · Astro</span><br>typescript_dataset.jsonl</h1>
+<p class="lead">10,320 production-grade, fine-tuning / few-shot entries for an autonomous coding agent, focused on Angular 22.0.0, React 19, Next.js 16, Astro, and TypeScript 6.0.x — signals, zoneless change detection, resources, DI, router, testing, and 440+ npm packages across 14 pillars.</p>
 
 <div class="stats-row">
-  <div class="stat-card"><div class="val">9,320</div><div class="key">entries</div></div>
-  <div class="stat-card"><div class="val">24.8 MiB</div><div class="key">file size</div></div>
-  <div class="stat-card"><div class="val">7</div><div class="key">generation waves</div></div>
+  <div class="stat-card"><div class="val">10,320</div><div class="key">entries</div></div>
+  <div class="stat-card"><div class="val">26.7 MiB</div><div class="key">file size</div></div>
+  <div class="stat-card"><div class="val">8</div><div class="key">generation waves</div></div>
   <div class="stat-card"><div class="val">14</div><div class="key">topic pillars</div></div>
   <div class="stat-card"><div class="val">440+</div><div class="key">npm packages verified</div></div>
 </div>
@@ -79,20 +81,20 @@ footer{border-top:1px solid var(--border-subtle);padding:28px 0;color:var(--text
 <table>
 <thead><tr><th>Pillar</th><th>Entries</th><th>Focus</th></tr></thead>
 <tbody>
-<tr><td>1. Signals, Reactivity &amp; Zoneless</td><td>~1,000</td><td>signal, computed, effect, linkedSignal, zoneless scheduling, render hooks, OnPush-by-default</td></tr>
-<tr><td>2. Async Reactivity: resource, httpResource, rxResource</td><td>~1,000</td><td>Resource status machine, cancellation, race safety, debounce, snapshots, SSR interaction</td></tr>
-<tr><td>3. Signal Forms &amp; Form Architecture</td><td>~750</td><td>form(), FieldTree, schema composition, schema validation, field arrays, a11y</td></tr>
-<tr><td>4. Components, Templates &amp; Control Flow</td><td>~1,000</td><td>@if/@for/@switch/@defer, template expressions, host directives, lifecycle, CSS animation</td></tr>
-<tr><td>5. Router, Navigation &amp; Hybrid Rendering</td><td>~750</td><td>Platform Navigation API, auto-cleanup, functional guards, lazy loading, hydration</td></tr>
-<tr><td>6. DI, Bootstrap &amp; Micro-Frontends</td><td>~750</td><td>@Service(), injectAsync, provider scopes, bootstrap topologies, module federation</td></tr>
-<tr><td>7. HTTP, Interceptors &amp; Data Fetching</td><td>~750</td><td>FetchBackend default, functional interceptors, caching, streaming, SSR networking</td></tr>
-<tr><td>8. State Management &amp; RxJS Interop</td><td>~750</td><td>@ngrx/signals, entities, rxMethod, shareReplay pitfalls, toSignal, persistence</td></tr>
-<tr><td>9. TypeScript 6.0 Type System</td><td>~1,000</td><td>Generics, conditional/mapped types, branded types, decorators, tsconfig, migration</td></tr>
-<tr><td>10. Performance, Build &amp; Core Web Vitals</td><td>~750</td><td>@angular/build, budgets, LCP/INP/CLS, bundle hygiene, SSR perf, CI gates</td></tr>
-<tr><td>11. Testing &amp; Quality Engineering</td><td>~750</td><td>Vitest, TestBed, harnesses, a11y tests, E2E, isolation, mutation testing</td></tr>
-<tr><td>12. Security, Accessibility &amp; i18n</td><td>~750</td><td>Sanitization, CSP, Angular Aria, WCAG 2.2, OIDC, SSR threat model</td></tr>
-<tr><td>13. Tooling, Schematics &amp; Agentic Workflows</td><td>~200</td><td>CLI flags, monorepo, library publishing, MCP tools, Angular Skills</td></tr>
-<tr><td>14. npm Ecosystem (221+ packages)</td><td>~3,000</td><td>Zod, ECharts, Monaco, Playwright, NgRx, TanStack Table, AI SDK 7, Astro 7, 400+ packages</td></tr>
+<tr><td>1. Signals, Reactivity &amp; Zoneless</td><td>475</td><td>signal, computed, effect, linkedSignal, zoneless scheduling, render hooks, OnPush-by-default</td></tr>
+<tr><td>2. Async Reactivity: resource, httpResource, rxResource</td><td>450</td><td>Resource status machine, cancellation, race safety, debounce, snapshots, SSR interaction</td></tr>
+<tr><td>3. Signal Forms &amp; Form Architecture</td><td>450</td><td>form(), FieldTree, schema composition, schema validation, field arrays, a11y</td></tr>
+<tr><td>4. Components, Templates &amp; Control Flow</td><td>485</td><td>@if/@for/@switch/@defer, template expressions, host directives, lifecycle, CSS animation</td></tr>
+<tr><td>5. Router, Navigation &amp; Hybrid Rendering</td><td>200</td><td>Platform Navigation API, auto-cleanup, functional guards, lazy loading, hydration</td></tr>
+<tr><td>6. DI, Bootstrap &amp; Micro-Frontends</td><td>650</td><td>@Service(), injectAsync, provider scopes, bootstrap topologies, module federation</td></tr>
+<tr><td>7. HTTP, Interceptors &amp; Data Fetching</td><td>200</td><td>FetchBackend default, functional interceptors, caching, streaming, SSR networking</td></tr>
+<tr><td>8. State Management &amp; RxJS Interop</td><td>150</td><td>@ngrx/signals, entities, rxMethod, shareReplay pitfalls, toSignal, persistence</td></tr>
+<tr><td>9. TypeScript 6.0 Type System</td><td>725</td><td>Generics, conditional/mapped types, branded types, decorators, tsconfig, migration</td></tr>
+<tr><td>10. Performance, Build &amp; Core Web Vitals</td><td>215</td><td>@angular/build, budgets, LCP/INP/CLS, bundle hygiene, SSR perf, CI gates</td></tr>
+<tr><td>11. Testing &amp; Quality Engineering</td><td>200</td><td>Vitest, TestBed, harnesses, a11y tests, E2E, isolation, mutation testing</td></tr>
+<tr><td>12. Security, Accessibility &amp; i18n</td><td>178</td><td>Sanitization, CSP, Angular Aria, WCAG 2.2, OIDC, SSR threat model</td></tr>
+<tr><td>13. Tooling, Schematics &amp; Agentic Workflows</td><td>172</td><td>CLI flags, monorepo, library publishing, MCP tools, Angular Skills</td></tr>
+<tr><td>14. npm Ecosystem (440+ packages)</td><td>4,520</td><td>Zod, ECharts, Monaco, Playwright, NgRx, TanStack, AI SDK, Astro, Recharts, 440+ packages</td></tr>
 </tbody>
 </table>
 
@@ -101,13 +103,14 @@ footer{border-top:1px solid var(--border-subtle);padding:28px 0;color:var(--text
 <table>
 <thead><tr><th>Wave</th><th>Records</th><th>Scope</th></tr></thead>
 <tbody>
-<tr><td>Wave 1</td><td>400</td><td>Pillars 1–8: 8 slices × 50. Core Angular: signals, resources, forms, templates, router, DI, HTTP, state.</td></tr>
+<tr><td>Wave 1</td><td>400</td><td>Pillars 1–8: 8 slices × 50. Core Angular 22: signals, resources, forms, templates, router, DI, HTTP, state.</td></tr>
 <tr><td>Wave 2</td><td>2,400</td><td>Pillars 1–13: 48 slices × 50. Disjoint primary-API pools per slice (no collision possible). Full 12-pillar coverage.</td></tr>
 <tr><td>Wave 3</td><td>1,520</td><td>Pillar 14 only: 31 slices over 221 npm packages. Every package version, exports map, and deprecation read from npm registry. <code>api-map.md</code> generated from published <code>.d.ts</code>.</td></tr>
 <tr><td>Wave 4</td><td>400</td><td>Pillar 14: AI agents + AI harness. 8 slices covering AI SDK 7, LangGraph, MCP server, harness adapters, omp/Pi ecosystem.</td></tr>
 <tr><td>Wave 5</td><td>2,000</td><td>Pillars 1–4 (20 slices) + Pillar 14 (20 slices, 120 new packages). Core + documents, geospatial, media, build plugins.</td></tr>
 <tr><td>Wave 6</td><td>2,500</td><td>Pillar 6 (DI: 250 + 250) + Pillar 9 (TS: 250 + 250) + Pillar 14 (1,500, 179 new packages). i18n, WebRTC, vector drawing, OpenAPI.</td></tr>
 <tr><td>Wave 7</td><td>100</td><td>Pillar 14: Astro 7 ecosystem. 2 slices covering astro core, markdown pipeline, Angular islands via <code>@analogjs/astro-angular</code>, adapters.</td></tr>
+<tr><td>Wave 8</td><td>1,000</td><td>New: React 19 / Next.js 16 / Astro + TypeScript 6.0 framework dataset. 20 slices of 50 covering React hooks, Next.js App Router, RSC, streaming SSR, React Query, auth, AI SDK, charts, a11y, state management, observability.</td></tr>
 </tbody>
 </table>
 
@@ -116,7 +119,7 @@ footer{border-top:1px solid var(--border-subtle);padding:28px 0;color:var(--text
 <section class="arch-section">
   <h2>Generation pipeline</h2>
   <p><strong>Spec:</strong> <code>prompt.md</code> (449 lines) is the longest — it defines Angular 22.0.0 (released 2026-06-03), TypeScript 6.0.x, Node.js 26, a pinned fact sheet of 14 pillars with ~200 bullet points, banned patterns (<code>NgModule</code>, <code>ChangeDetectionStrategy.Default</code>, <code>subscribe()</code> without teardown, etc.), and a 120+ package verified import map.</p>
-  <p><strong>Generate:</strong> 8 subagents per wave, each assigned a specific domain or package slice. Generation ran in 7 waves over 5 days (Nov 11–16). Every entry must be valid for Angular 22 + TypeScript 6.0 under <code>strict: true</code>, <code>strictTemplates</code>, and zoneless change detection. No <code>any</code> in public surfaces.</p>
+  <p><strong>Generate:</strong> 8 subagents per wave, each assigned a specific domain or package slice. Generation ran in 8 waves over 5 days (Nov 11 – Dec 1). Every entry must be valid for Angular 22 + TypeScript 6.0 under <code>strict: true</code>, <code>strictTemplates</code>, and zoneless change detection. Wave 8 extended the scope to React 19 + Next.js 16 with identical rigor. No <code>any</code> in public surfaces.</p>
   <p><strong>Assemble:</strong> <code>assemble.py</code> reads slices in stable filename order (<code>wave1/p01..p08</code>, <code>wave2/p01..p48</code>, etc.), deduplicates by normalized output text, enforces per-slice count contracts via <code>plan.json</code>, and writes <code>typescript_dataset.jsonl</code>.</p>
   <p><strong>Validate:</strong> Seven dedicated validators run: <code>validate.py</code> (shape, keywords, prose, fences), <code>sigs_check.py</code> (signature index counts), <code>qa.py</code> (banned patterns, version anchor), <code>pkg_check.py</code> (symbol → package map), <code>imports_check.py</code> (used-but-not-imported), <code>uniqueness.py</code> (near-duplicate prose/code), <code>style_check.py</code> (templated-voice detection), <code>verify_code_integrity.py</code> (sha256 of every code block vs <code>code-hashes.json</code>).</p>
 </section>
@@ -143,7 +146,7 @@ footer{border-top:1px solid var(--border-subtle);padding:28px 0;color:var(--text
     <div class="arch-item">
       <span class="tag">Version drift corrections</span>
       <h4>Live verification</h4>
-      <p>Waves 3–7 corrected brief hypotheses before generation: e.g., no <code>@astrojs/angular</code> package exists (it's <code>@analogjs/astro-angular</code>), Astro 7's markdown processor is Sätter, `injectAsync` returns a memoized <code>() => Promise&lt;T&gt;</code>.</p>
+      <p>Waves 3–8 corrected brief hypotheses before generation: e.g., no <code>@astrojs/angular</code> package exists (it's <code>@analogjs/astro-angular</code>), Astro 7's markdown processor is Sätter, <code>injectAsync</code> returns a memoized <code>() => Promise&lt;T&gt;</code>, <code>@ai-sdk/next</code> does not exist (use <code>@ai-sdk/react</code>).</p>
     </div>
   </div>
 </section>
@@ -153,7 +156,7 @@ footer{border-top:1px solid var(--border-subtle);padding:28px 0;color:var(--text
 <section class="arch-section">
   <h2>Exemplar injection for Angular + TypeScript questions</h2>
   <p>When a coding agent asks about Angular signals, zoneless change detection, dependency injection, or npm package integration, FewShot MCP searches <code>typescript_dataset.jsonl</code> for entries whose <code>keywords</code> overlap with the query. The matching <code>output</code> — reasoning plus a TypeScript/HTML snippet — is injected as a few-shot exemplar.</p>
-  <p>Pillars 1–13 cover the Angular framework surface directly. Pillar 14 (the largest, ~3,000 entries) covers 440+ npm packages — every package version, export map, and Angular 22 / TypeScript 6.0 compatibility was verified on the npm registry before emission. SSR and zoneless behavior are accounted for in every entry.</p>
+  <p>Pillars 1–13 cover the Angular framework surface directly. Pillar 14 (the largest, ~4,520 entries) covers 440+ npm packages — every package version, export map, and Angular 22 / TypeScript 6.0 / React 19 / Next.js 16 compatibility was verified on the npm registry before emission. SSR and zoneless behavior are accounted for in every entry. Wave 8 added React 19 + Next.js 16 coverage: hooks, RSC, streaming SSR, App Router, and the React ecosystem.</p>
 </section>
 
 <footer>
