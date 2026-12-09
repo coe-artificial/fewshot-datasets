@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="python314_dataset.jsonl — 8,349 entries for FewShot MCP covering CPython 3.13/3.14 across 12 pillars.">
-<title>python314_dataset.jsonl — Python 3.13/3.14 | FewShot MCP</title>
+<meta name="description" content="python-patterns.jsonl — 8,349 entries for FewShot MCP covering CPython 3.13/3.14 across 12 pillars.">
+<title>python-patterns.jsonl — Python 3.13/3.14 | FewShot MCP</title>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{--bg-canvas:#090a0f;--bg-surface:#10121a;--bg-surface-elevated:#161924;--border-subtle:rgba(255,255,255,0.06);--text-primary:rgba(255,255,255,0.92);--text-secondary:rgba(255,255,255,0.62);--text-tertiary:rgba(255,255,255,0.42);--accent:#3ddc84;--accent-dim:rgba(61,220,132,0.12);--blue:#5b8af0;--blue-dim:rgba(91,138,240,0.12);--amber:#ffb347;--amber-dim:rgba(255,179,71,0.1);--purple:#a78bfa;--purple-dim:rgba(167,139,250,0.1);--shadow-ambient:0 1px 1px rgba(0,0,0,0.08),0 4px 8px rgba(0,0,0,0.12),0 16px 32px -4px rgba(0,0,0,0.24);--ease-out-expo:cubic-bezier(0.16,1,0.3,1)}
@@ -58,7 +58,7 @@ footer{border-top:1px solid var(--border-subtle);padding:28px 0;color:var(--text
 
 <a class="back" href="index.html">← Back to all datasets</a>
 
-<h1><span class="badge badge-accent" style="vertical-align:middle;margin-right:8px">Python · 3.13/3.14</span><br>python314_dataset.jsonl</h1>
+<h1><span class="badge badge-accent" style="vertical-align:middle;margin-right:8px">Python · 3.13/3.14</span><br>python-patterns.jsonl</h1>
 <p class="lead">8,349 production-grade entries for an autonomous coding agent, focused on modern Python — CPython 3.13/3.14 stdlib and PyPI ecosystem. Headless server &amp; library engineering only: no GUI, no desktop, no TUI.</p>
 
 <div class="stats-row">
@@ -109,7 +109,7 @@ footer{border-top:1px solid var(--border-subtle);padding:28px 0;color:var(--text
   <h2>Generation pipeline</h2>
   <p><strong>Spec:</strong> <code>prompt.md</code> (182 lines) defines the target platform (CPython 3.13/3.14), 12 pillars with ~100 bullet points, and a stricter zero-trust rule than .NET: ≥95% confidence required for every API, module path, or PyPI contract before emission.</p>
   <p><strong>Generate:</strong> 24 concurrent subagents (2 per pillar, split _a/_b), each assigned a specific domain, generate entries in a loop. Every snippet passes <code>ast.parse</code> on CPython 3.14.7 before the entry is accepted.</p>
-  <p><strong>Assemble:</strong> <code>assemble.py</code> reads every <code>wave*/pillar*.jsonl</code>, appends 2–3 pillar-level keywords, deduplicates by output text + keyword set, and writes <code>python314_dataset.jsonl</code>.</p>
+  <p><strong>Assemble:</strong> <code>assemble.py</code> reads every <code>wave*/pillar*.jsonl</code>, appends 2–3 pillar-level keywords, deduplicates by output text + keyword set, and writes <code>python-patterns.jsonl</code>.</p>
   <p><strong>Validate:</strong> <code>validate.py</code> enforces: valid JSON, keyword count 6–12, prose ≤14 sentences (fence-aware), exactly one <code>```python</code> code block that passes <code>ast.parse</code>, and cross-file duplicate-signature report. 0 issues across all 6 waves.</p>
   <p><strong>Execution:</strong> Wave 4 snippets were executed in isolated subprocesses (stubbed network/LLM/broker/cloud; real SQLite, fakeredis, Temporal, gRPC, httpx MockTransport). Version drift was corrected, not guessed — e.g. <code>pstats.SortKey.TOTTIME</code> does not exist, <code>asyncio.Barrier.abort()</code> is a coroutine, starlette 1.10 dropped <code>on_startup</code>.</p>
 </section>
@@ -129,7 +129,7 @@ footer{border-top:1px solid var(--border-subtle);padding:28px 0;color:var(--text
 
 <section class="arch-section">
   <h2>How FewShot MCP uses this dataset</h2>
-  <p>When a coding agent asks about CPython internals, PyPI packages, async patterns, Linux syscalls, or AI toolchains, FewShot MCP searches <code>python314_dataset.jsonl</code> for entries whose <code>keywords</code> overlap with the query. The matching <code>output</code> — reasoning plus a syntax-checked Python snippet — is injected as a few-shot exemplar.</p>
+  <p>When a coding agent asks about CPython internals, PyPI packages, async patterns, Linux syscalls, or AI toolchains, FewShot MCP searches <code>python-patterns.jsonl</code> for entries whose <code>keywords</code> overlap with the query. The matching <code>output</code> — reasoning plus a syntax-checked Python snippet — is injected as a few-shot exemplar.</p>
   <p>The Deep PyPI pillar (1,839 entries) is the largest single pillar because third-party APIs are the #1 failure mode for small LLMs. Every PyPI package in that pillar was installed, introspected, and executed offline during generation — the exemplars are not guesses.</p>
 </section>
 
